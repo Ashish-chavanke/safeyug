@@ -56,22 +56,6 @@ This project was built to:
 
 ---
 
-## 🚀 Future Improvements
-
-* 🔥 Password strength meter
-* 🔔 Copy success notification
-* 🎨 More UI animations
-* 🌍 Custom domain
-
----
-
 ## 👨‍💻 Author
 
 **Ashish Chavanke**
-Cybersecurity Student
-
----
-
-## ⭐ Show your support
-
-If you like this project, give it a ⭐ on GitHub!
